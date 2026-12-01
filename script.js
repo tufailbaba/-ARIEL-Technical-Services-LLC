@@ -29,7 +29,7 @@ document.querySelector('#enquiry-form').addEventListener('submit', event => {
     `Service: ${data.get('service')}`,
     `Details: ${data.get('message') || 'Not provided'}`
   ].join('\n');
-  window.open(`https://wa.me/971501510027?text=${encodeURIComponent(message)}`, '_blank', 'noopener');
+  window.open(`https://wa.me/971544849828?text=${encodeURIComponent(message)}`, '_blank', 'noopener');
 });
 
 document.querySelectorAll('a[href="#privacy"], a[href="#terms"]').forEach(link => {
